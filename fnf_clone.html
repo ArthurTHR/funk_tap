@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"
+    />
+    <title>Mini FNF</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <canvas id="game" tabindex="0" style="display: none"></canvas>
+    </div>
+    <div class="hint">
+      Toque ou segure para notas HOLD • Toque em qualquer lugar para reiniciar
+      após Game Over
+    </div>
+    <div id="config">
+      <h2>Configurar teclas</h2>
+      <p style="opacity: 0.8; margin-bottom: 6px">
+        Toque no campo e pressione a tecla desejada. Padrão: setas (ou toque nas
+        faixas no mobile).
+      </p>
+      <div class="row">
+        <div>Esquerda: <span class="key" id="bindLeft">←</span></div>
+        <div>Baixo: <span class="key" id="bindDown">↓</span></div>
+      </div>
+      <div class="row">
+        <div>Cima: <span class="key" id="bindUp">↑</span></div>
+        <div>Direita: <span class="key" id="bindRight">→</span></div>
+      </div>
+      <div class="row" style="margin-top: 8px; gap: 6px">
+        <button id="startBtn">Iniciar Jogo</button>
+        <button class="smallbtn" id="resetDefault">Padrão</button>
+        <button class="smallbtn" id="clearBinds">Limpar binds salvos</button>
+      </div>
+    </div>
+    <script src="game.js"></script>
+  </body>
+</html>
